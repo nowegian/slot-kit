@@ -1,0 +1,16 @@
+{
+  "_about": "Names and settings for this game. Every key fills a {{KEY}} in the source. Pays, odds and bonus maths live in src/engine.js.",
+  "GAME_TITLE": "Frostfang Hollow Link",
+  "MASCOT": "Frostfang",
+  "FREE_NAME": "Moonrise Free Games",
+  "FREE_SHORT": "Moonrise",
+  "HUNT_NAME": "Diamond Hunt",
+  "LINK_NAME": "Frost Link",
+  "PICK_NAME": "Snowball Fight",
+  "CRACK_NAME": "Ice Crack",
+  "SAVE_KEY": "ffh-link-v2",
+  "_jackpots": "Shared jackpots on the public website. Leave SUPABASE_URL empty for local jackpots only. JACKPOT_ID is this game's row in the game_jackpots table (see tools/supabase_setup.sql).",
+  "JACKPOT_ID": "frostfang",
+  "SUPABASE_URL": "",
+  "SUPABASE_KEY": ""
+}
